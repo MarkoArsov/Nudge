@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Nudge">
+  <rect width="512" height="512" fill="#10203A"/>
+  <rect x="112" y="214" width="28" height="84" rx="13" fill="#EFF5FB"/>
+  <rect x="140" y="190" width="48" height="132" rx="18" fill="#0864DF"/>
+  <rect x="188" y="239" width="136" height="34" rx="17" fill="#EFF5FB"/>
+  <rect x="324" y="190" width="48" height="132" rx="18" fill="#0864DF"/>
+  <rect x="372" y="214" width="28" height="84" rx="13" fill="#EFF5FB"/>
+</svg>
